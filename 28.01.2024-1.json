@@ -1,0 +1,25 @@
+{
+    "name": "Tony Cook",
+    "age": 4,
+    "address": {
+        "street": "Wilcox Trafficway",
+        "city": "West Bobby",
+        "state": "Montana",
+        "zip": "29830"
+    },
+    "contact": {
+        "phone": "283-236-0438x9906",
+        "servicePhone": "800294112"
+    },
+    "birthday": "2021-29-07",
+    "ip": "27.63.10.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear pass serve those.\nFire personal above say. Reality hospital right.\nOffer region professor condition. By blue discussion edge. Pick imagine nice use voice forget budget accept.",
+        "bio": "Girl more about cause box save. But ability first age. Follow whom woman move read turn view. Open would subject wish.\nFederal indeed stage baby scene it. A employee stage low make."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
