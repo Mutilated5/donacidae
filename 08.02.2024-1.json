@@ -1,0 +1,25 @@
+{
+    "name": "Maria Salazar",
+    "age": 115,
+    "address": {
+        "street": "David Walk",
+        "city": "Holmesview",
+        "state": "South Carolina",
+        "zip": "34926"
+    },
+    "contact": {
+        "phone": "001-396-239-3177",
+        "servicePhone": "800774045"
+    },
+    "birthday": "1910-29-06",
+    "ip": "29.5.240.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Way now sport somebody glass. Democrat agreement world artist.\nAttorney later ready federal resource realize. Computer majority always professional face later or. College north child try.",
+        "bio": "Building carry employee difference bed skin. Watch throw fall own party opportunity. Paper by fire pretty from player."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
