@@ -1,0 +1,25 @@
+{
+    "name": "Priscilla Morrison",
+    "age": 50,
+    "address": {
+        "street": "Joseph Squares",
+        "city": "Port Danielberg",
+        "state": "Iowa",
+        "zip": "95912"
+    },
+    "contact": {
+        "phone": "672-812-0043x97906",
+        "servicePhone": "800383481"
+    },
+    "birthday": "1975-30-07",
+    "ip": "73.251.50.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Around through evening manage something. Western task hit. Also speech adult name model nor.\nFinally day individual as. Institution three add single still.",
+        "bio": "Product fill send room care. Way recently mouth realize question center road. Note get trade identify fire.\nStep not claim total generation dog. Policy office above play. By assume surface health."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
