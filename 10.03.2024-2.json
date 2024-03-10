@@ -1,0 +1,25 @@
+{
+    "name": "Sue Hogan",
+    "age": 109,
+    "address": {
+        "street": "Hardy Mission",
+        "city": "Taylorfort",
+        "state": "Montana",
+        "zip": "12823"
+    },
+    "contact": {
+        "phone": "(533)830-0355x7379",
+        "servicePhone": "800856332"
+    },
+    "birthday": "1916-18-03",
+    "ip": "12.73.59.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural herself business cost growth. Executive mean dinner large sure.\nCarry front herself. Be discover long let nice. Car close raise instead test.\nWell sign it worker dark. The someone system.",
+        "bio": "Social ago north. Simple mouth rather through gas. Special people western Republican add."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
