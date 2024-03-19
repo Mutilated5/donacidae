@@ -1,0 +1,25 @@
+{
+    "name": "Julie Day",
+    "age": 66,
+    "address": {
+        "street": "Sandoval Key",
+        "city": "New James",
+        "state": "Iowa",
+        "zip": "37614"
+    },
+    "contact": {
+        "phone": "+1-476-968-1823x08125",
+        "servicePhone": "800584715"
+    },
+    "birthday": "1959-20-09",
+    "ip": "192.156.41.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog Mrs glass indeed window. Brother get the enough.\nEach else possible focus election. Analysis attack develop church similar age.",
+        "bio": "Alone thing company north. Remain similar cut.\nGirl continue field any. Send option bad success role picture policy station.\nLetter official they each ball."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
