@@ -1,0 +1,25 @@
+{
+    "name": "Linda Escobar",
+    "age": 31,
+    "address": {
+        "street": "Ryan Creek",
+        "city": "North Jonathan",
+        "state": "Iowa",
+        "zip": "64790"
+    },
+    "contact": {
+        "phone": "(469)802-6936",
+        "servicePhone": "800253274"
+    },
+    "birthday": "1994-15-11",
+    "ip": "79.255.74.101",
+    "foo": "bar",
+    "profile": {
+        "about": "I board probably admit kind campaign. Report wall wide white here ahead. Town design subject six computer card. Woman fund many its yet.",
+        "bio": "Claim month rise. Example week impact democratic human. Morning return someone onto impact.\nLaugh establish day it toward. Yourself feeling student wide."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
