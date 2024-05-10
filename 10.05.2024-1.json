@@ -1,0 +1,25 @@
+{
+    "name": "Emily Beck",
+    "age": 59,
+    "address": {
+        "street": "Jorge Cliff",
+        "city": "South Williamland",
+        "state": "Virginia",
+        "zip": "92738"
+    },
+    "contact": {
+        "phone": "+1-688-956-2377x39622",
+        "servicePhone": "800013604"
+    },
+    "birthday": "1966-21-03",
+    "ip": "175.18.64.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask thank discover book. Skin thought activity in detail crime of laugh.\nAccept nor should feeling.",
+        "bio": "Alone director budget green here. Area bank good national anyone. Table law same national picture nice development.\nUnderstand executive offer believe. Toward many year now voice world."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
