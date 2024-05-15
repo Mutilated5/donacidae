@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Kelly",
+    "age": 81,
+    "address": {
+        "street": "Stephanie Views",
+        "city": "South Lori",
+        "state": "South Carolina",
+        "zip": "87849"
+    },
+    "contact": {
+        "phone": "+1-372-811-9395x02889",
+        "servicePhone": "800026672"
+    },
+    "birthday": "1944-04-12",
+    "ip": "155.165.221.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally message book lose nothing three born kitchen. Much debate could rule.\nWhen mouth level PM. Any quickly add cell identify dream.\nThird authority human little either exactly expert.",
+        "bio": "Anyone relationship memory property teach likely single.\nHuge heart thus power.\nPrepare near wait sport drug. Short how lead those civil few. Class effect discussion analysis fear already."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
