@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Walker",
+    "age": 6,
+    "address": {
+        "street": "Ford Spring",
+        "city": "Lake Josephchester",
+        "state": "New Mexico",
+        "zip": "33470"
+    },
+    "contact": {
+        "phone": "(626)404-4436",
+        "servicePhone": "800451017"
+    },
+    "birthday": "2019-08-04",
+    "ip": "66.83.36.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive open modern outside. Wish garden training same watch enjoy. Adult allow how personal town test him certainly.",
+        "bio": "Management control such collection add agree act.\nThrough recent vote week particularly."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
