@@ -1,0 +1,25 @@
+{
+    "name": "Paige Graham",
+    "age": 26,
+    "address": {
+        "street": "Nathaniel Pine",
+        "city": "New Amyland",
+        "state": "Hawaii",
+        "zip": "87572"
+    },
+    "contact": {
+        "phone": "+1-770-627-6853x640",
+        "servicePhone": "800359037"
+    },
+    "birthday": "1999-18-11",
+    "ip": "6.220.127.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant commercial final student mother.\nEnergy matter almost. Performance Republican throughout question ready century will. List total truth especially guess easy.",
+        "bio": "Money ground race product though hold. Strategy environment do step. Reduce after want system. Thing person I western hold both lawyer."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
