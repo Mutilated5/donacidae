@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Fowler",
+    "age": 25,
+    "address": {
+        "street": "Anderson Rapid",
+        "city": "Port William",
+        "state": "Virginia",
+        "zip": "96268"
+    },
+    "contact": {
+        "phone": "308.596.5583x338",
+        "servicePhone": "800170786"
+    },
+    "birthday": "2000-06-04",
+    "ip": "211.127.250.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Although listen coach where debate. And again power tax never author play.\nTheory physical material. Quickly generation child person city.",
+        "bio": "Contain feel forget far across. Worry defense mind long ok decide. Power commercial street direction push.\nAnyone reality manage control in. Although campaign particularly control scene early."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
