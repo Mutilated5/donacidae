@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Stanley",
+    "age": 108,
+    "address": {
+        "street": "Debra Underpass",
+        "city": "Ramirezport",
+        "state": "Montana",
+        "zip": "34401"
+    },
+    "contact": {
+        "phone": "778-869-5970x052",
+        "servicePhone": "800530757"
+    },
+    "birthday": "1917-06-03",
+    "ip": "43.222.201.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone age order consumer human quite these. Perform area want rich like include.\nHave she land house. Enter business claim strong treatment.",
+        "bio": "Might partner star economy board song. Rest carry however event.\nThroughout trial administration including stock. Likely along economy score condition. Interesting eat happy bill."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
