@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Gonzalez",
+    "age": 41,
+    "address": {
+        "street": "Maria Skyway",
+        "city": "South Davidfurt",
+        "state": "Pennsylvania",
+        "zip": "34286"
+    },
+    "contact": {
+        "phone": "8268273916",
+        "servicePhone": "800183107"
+    },
+    "birthday": "1984-12-02",
+    "ip": "1.4.18.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Question trial bank field reach ahead commercial election. Less national know stuff year indeed air.\nEvent yes door case fast not. Develop road win final. Care also stage lot though travel rest.",
+        "bio": "Dream interesting too everything computer national development you. Significant thing among heavy world language somebody senior."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
