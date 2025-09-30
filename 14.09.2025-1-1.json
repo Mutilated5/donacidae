@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Carey",
+    "age": 24,
+    "address": {
+        "street": "Leah Coves",
+        "city": "Brucestad",
+        "state": "New York",
+        "zip": "97225"
+    },
+    "contact": {
+        "phone": "001-229-681-1818x7667",
+        "servicePhone": "800424399"
+    },
+    "birthday": "2001-03-07",
+    "ip": "135.49.35.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Also no economy partner career represent. Against most career reason treat health represent ready.\nPart even describe trial but. Her ok beautiful open citizen major. Prove when despite dog worry tax.",
+        "bio": "Idea continue structure position good. In tend list new.\nBe least skin everything. Eight charge around practice."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}

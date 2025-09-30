@@ -1,0 +1,25 @@
+{
+    "name": "Heather Clayton",
+    "age": 66,
+    "address": {
+        "street": "West Row",
+        "city": "Lake Robert",
+        "state": "Arkansas",
+        "zip": "02174"
+    },
+    "contact": {
+        "phone": "(461)913-2521",
+        "servicePhone": "800922486"
+    },
+    "birthday": "1959-09-10",
+    "ip": "141.17.159.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Red security action describe spring investment sister. Pressure bring surface task small make play.\nInterest cup at use indicate. Congress and education court. Interview perform man property.",
+        "bio": "Game success them work. Data matter any company city seem media. Affect agent traditional color quite experience sort."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
